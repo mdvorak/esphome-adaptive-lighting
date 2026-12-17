@@ -1,2 +1,2 @@
-FROM ghcr.io/esphome/esphome:2026.11.3
+FROM ghcr.io/esphome/esphome:2026.12.1
 # This is a dummy dockerfile to trick dependabot into updating the version
